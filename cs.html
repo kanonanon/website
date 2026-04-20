@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Department of Computer Science - UM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<div class="cs-hero">
+    <div class="cs-hero-content">
+
+        <!-- LOGOS -->
+        <div class="logo-container">
+            <img src="images/um-logo.jpg" alt="UM Logo" class="logo">
+            <img src="images/cs-logo.jpg" alt="CS Logo" class="logo">
+        </div>
+
+        <!-- TEXT -->
+        <h1 class="cs-title">The University of Manila</h1>
+        <p class="cs-subtitle">Department of Computer Science</p>
+            <div class="nav-buttons">
+                <a href="um.html">UM</a>
+                <a href="personal.html">Personal</a>
+                <a href="index.html">Company</a>
+            </div>
+    </div>
+</div>
+
+<!-- MISSION -->
+<section class="dark">
+    <h2>Mission</h2>
+    <p>
+        The Department of Computer Science aims to develop competent, innovative,
+        and ethically responsible computing professionals who can contribute to
+        technological advancement and nation-building through problem-solving,
+        research, and software development excellence.
+    </p>
+</section>
+
+<!-- VISION -->
+<section class="light">
+    <h2>Vision</h2>
+    <p>
+        To be a leading center of excellence in Computer Science education,
+        producing globally competitive graduates equipped with strong analytical
+        skills, creativity, and a passion for innovation in the digital era.
+    </p>
+</section>
+
+<!-- MOTTO -->
+<section class="dark">
+    <h2>Motto</h2>
+    <p>
+        Code with purpose. Innovate with integrity. Lead with knowledge.
+    </p>
+</section>
+
+<section class="cs-history fade-in">
+    <h2>History of Computer Science Department</h2>
+    <p>
+        The Department of Computer Science at the University of Manila was established to
+        prepare students for the rapidly evolving world of technology. It began as a small
+        program focused on basic computing and programming principles, and has since grown
+        into a full-fledged department producing skilled developers, analysts, and innovators.
+    </p>
+    <p>
+        Over the years, the department has adapted to modern technologies such as web
+        development, artificial intelligence, and data science, continuously shaping students
+        to become future-ready professionals in the tech industry.
+    </p>
+</section>
+
+<section class="professors fade-in">
+    <h2>Computer Science Professors</h2>
+
+    <div class="prof-grid">
+
+        <div class="prof-card">
+            <img src="images/borces1.png">
+            <p>Prof. Joselito Borces</p>
+        </div>
+
+        <div class="prof-card">
+            <img src="images/borces2.png">
+            <p>Prof. Marjorie Borces</p>
+        </div>
+
+        <div class="prof-card">
+            <img src="images/fallorina.png">
+            <p>Prof. Rochelle Fallorina</p>
+        </div>
+
+        <div class="prof-card">
+            <img src="images/plaza.png">
+            <p>Prof. Rogelio Plaza</p>
+        </div>
+
+        <div class="prof-card">
+            <img src="images/ramos.png">
+            <p>Prof. Ervin Ramos</p>
+        </div>
+
+        <div class="prof-card">
+            <img src="images/verde.png">
+            <p>Prof. Stanley Verde</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cs-events fade-in">
+
+    <h2>Department Events</h2>
+
+    <div class="events-grid">
+
+        <!-- EVENT 1 -->
+        <div class="event-card">
+            <img src="images/event1.png" alt="Hackathon Event">
+            <h3>Acquantance Party 2025</h3>
+            <p>
+                To welcome the freshmen, the Department threw a
+                party get to know each and have each batch grow closer.
+            </p>
+        </div>
+
+        <!-- EVENT 2 -->
+        <div class="event-card">
+            <img src="images/event2.png" alt="Seminar Event">
+            <h3>Clean Up Drive</h3>
+            <p>
+                Students and faculty worked together in a community clean-up drive,
+                promoting environmental awareness and responsibility. The activity
+                encouraged teamwork while making a positive impact on the surroundings.
+            </p>
+        </div>
+
+        <!-- EVENT 3 -->
+        <div class="event-card">
+            <img src="images/event3.png" alt="Workshop Event">
+            <h3>Sportsfest 2025</h3>
+            <p>
+                The annual sportfest brought students together through friendly
+                competition, showcasing teamwork, sportsmanship, and school spirit
+                across various athletic events and games.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<button id="scrollBtn">⬇</button>
+<script>
+    const btn = document.getElementById('scrollBtn');
+
+    window.addEventListener('scroll', () => {
+        const atBottom = window.innerHeight + window.scrollY >= document.body.offsetHeight - 50;
+        btn.textContent = atBottom ? '⬆' : '⬇';
+    });
+
+    btn.addEventListener('click', () => {
+        const atBottom = window.innerHeight + window.scrollY >= document.body.offsetHeight - 50;
+        if (atBottom) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+    });
+</script>
+
+</body>
+</html>
